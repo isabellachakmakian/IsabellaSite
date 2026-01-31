@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isabella Chakmakian | Mechanical Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background Canvas -->
+    <canvas id="particleCanvas"></canvas>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Isabella Chakmakian</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-animation"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Isabella</span> Chakmakian
+                </h1>
+                <p class="hero-subtitle">
+                    <img src="images/University-of-California-Irvine-the-Seal-Logo-3.png" alt="UCI Logo" class="uci-logo">
+                    University of California, Irvine
+                </p>
+                <p class="hero-description">I'm a <span class="hero-badge-inline">mechanical engineering</span> major at UCI working on projects in design, analysis, and prototyping</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View My Work</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-divider"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-card glass-card">
+                    <div class="about-text">
+                        <p>
+                            I am a Mechanical Engineering Major at the University of California, Irvine, 
+                            dedicated to applying engineering principles to solve real-world challenges. 
+                            My studies focus on mechanical design, thermodynamics, and materials science.
+                        </p>
+                        <p>
+                            Through my coursework and projects, I've developed strong skills in CAD modeling, 
+                            finite element analysis, and prototyping. I'm passionate about creating innovative 
+                            solutions that bridge theory and practical application.
+                        </p>
+                    </div>
+                    <div class="experience-logos">
+                        <div class="logo-carousel">
+                            <div class="logo-track">
+                                <div class="logo-item">
+                                    <img src="images/MATLAB-logo.png" alt="MATLAB" class="experience-logo">
+                                </div>
+                                <div class="logo-item">
+                                    <img src="images/SolidWorks-Logo.png" alt="SolidWorks" class="experience-logo">
+                                </div>
+                                <div class="logo-item">
+                                    <img src="images/Python-logo-notext.svg.png" alt="Python" class="experience-logo python-logo">
+                                </div>
+                                <!-- Duplicate for seamless loop -->
+                                <div class="logo-item">
+                                    <img src="images/MATLAB-logo.png" alt="MATLAB" class="experience-logo">
+                                </div>
+                                <div class="logo-item">
+                                    <img src="images/SolidWorks-Logo.png" alt="SolidWorks" class="experience-logo">
+                                </div>
+                                <div class="logo-item">
+                                    <img src="images/Python-logo-notext.svg.png" alt="Python" class="experience-logo python-logo">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-divider"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">My Projects</h2>
+            </div>
+            <p class="section-subtitle">A showcase of my engineering work and design projects</p>
+            <div class="projects-grid">
+                <!-- Project Placeholder 1 -->
+                <div class="project-card">
+                    <div class="project-number">01</div>
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <div class="placeholder-icon">🔩</div>
+                            <span>Project Image</span>
+                        </div>
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Project Title 1</h3>
+                        <p class="project-description">
+                            Add a description of your project here. Include details about the problem you solved, 
+                            the engineering principles applied, and the results achieved.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">CAD</span>
+                            <span class="tag">Design</span>
+                        </div>
+                        <a href="#" class="project-link">
+                            <span>View Details</span>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project Placeholder 2 -->
+                <div class="project-card">
+                    <div class="project-number">02</div>
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <div class="placeholder-icon">📊</div>
+                            <span>Project Image</span>
+                        </div>
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Project Title 2</h3>
+                        <p class="project-description">
+                            Add a description of your project here. Include details about the problem you solved, 
+                            the engineering principles applied, and the results achieved.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Analysis</span>
+                            <span class="tag">Simulation</span>
+                        </div>
+                        <a href="#" class="project-link">
+                            <span>View Details</span>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project Placeholder 3 -->
+                <div class="project-card">
+                    <div class="project-number">03</div>
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <div class="placeholder-icon">🔬</div>
+                            <span>Project Image</span>
+                        </div>
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Project Title 3</h3>
+                        <p class="project-description">
+                            Add a description of your project here. Include details about the problem you solved, 
+                            the engineering principles applied, and the results achieved.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Prototyping</span>
+                            <span class="tag">Testing</span>
+                        </div>
+                        <a href="#" class="project-link">
+                            <span>View Details</span>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-divider"></div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Get In Touch</h2>
+            </div>
+            <p class="section-subtitle">I'm always open to discussing engineering projects and opportunities</p>
+            <div class="contact-content">
+                <div class="contact-grid">
+                    <a href="mailto:your.email@example.com" class="contact-card glass-card">
+                        <div class="contact-icon">✉️</div>
+                        <strong>Email</strong>
+                        <span>isabellachakmakian@gmail.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/isabella-chakmakian-768a692b5/" target="_blank" class="contact-card glass-card">
+                        <div class="contact-icon">
+                            <img src="images/linkedin-logo-linkedin-icon-transparent-free-png.webp" alt="LinkedIn" class="contact-logo">
+                        </div>
+                        <strong>LinkedIn</strong>
+                        <span>Connect with me on LinkedIn</span>
+                    </a>
+                    <div class="contact-card glass-card">
+                        <div class="contact-icon">📍</div>
+                        <strong>Location</strong>
+                        <span>Southern California</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Isabella Chakmakian.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
