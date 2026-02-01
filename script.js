@@ -194,7 +194,32 @@ document.addEventListener('DOMContentLoaded', () => {
         header.style.transition = `opacity 0.6s ease ${index * 0.1}s, transform 0.6s ease ${index * 0.1}s`;
         observer.observe(header);
     });
+
+    // Initialize Slideshow
+    initializeSlideshow();
 });
+
+// Slideshow Functionality
+function initializeSlideshow() {
+    const slideshows = document.querySelectorAll('.slideshow');
+    
+    slideshows.forEach(slideshow => {
+        const images = slideshow.querySelectorAll('img');
+        if (images.length === 0) return;
+        
+        let currentIndex = 0;
+        
+        // Show first image
+        images[0].classList.add('active');
+        
+        // Change image every 3 seconds
+        setInterval(() => {
+            images[currentIndex].classList.remove('active');
+            currentIndex = (currentIndex + 1) % images.length;
+            images[currentIndex].classList.add('active');
+        }, 3000);
+    });
+}
 
 // Parallax effect for hero section
 window.addEventListener('scroll', () => {
@@ -263,3 +288,61 @@ if (window.innerWidth < 768) {
         }, 100);
     }
 }
+
+// Image Gallery Modal Functionality
+let modal = document.getElementById('imageModal');
+let modalImage = document.getElementById('modalImage');
+let currentImageIndex = 0;
+let images = [
+    'images/images F1/f1.png',
+    'images/images F1/f1pic2.png',
+    'images/images F1/f1pic3.png',
+    'images/images F1/f1pic4.png',
+    'images/images F1/f1pic5.png',
+    'images/images F1/f1pic6.png',
+    'images/images F1/f1pic7.png'
+];
+
+function openModal() {
+    if (images.length > 0) {
+        modal.style.display = 'block';
+        modalImage.src = images[currentImageIndex];
+        modalImage.onerror = () => {
+            console.error('Image failed to load:', images[currentImageIndex]);
+            // Optionally, show a placeholder or skip to next
+        };
+        document.body.style.overflow = 'hidden';
+    }
+}
+
+function closeModal() {
+    modal.style.display = 'none';
+    document.body.style.overflow = 'auto';
+}
+
+function changeImage(direction) {
+    modalImage.style.opacity = '0';
+    setTimeout(() => {
+        currentImageIndex = (currentImageIndex + direction + images.length) % images.length;
+        modalImage.src = images[currentImageIndex];
+        modalImage.style.opacity = '1';
+    }, 250);
+}
+
+// Close modal on escape key
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal.style.display === 'block') {
+        closeModal();
+    } else if (e.key === 'ArrowLeft' && modal.style.display === 'block') {
+        changeImage(-1);
+    } else if (e.key === 'ArrowRight' && modal.style.display === 'block') {
+        changeImage(1);
+    }
+});
+
+// Close modal when clicking outside the image
+modal.addEventListener('click', (e) => {
+    if (e.target === modal) {
+        closeModal();
+    }
+});

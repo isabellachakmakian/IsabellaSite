@@ -125,23 +125,33 @@
                 <!-- Project Placeholder 1 -->
                 <div class="project-card">
                     <div class="project-number">01</div>
-                    <div class="project-image">
-                        <div class="project-placeholder">
-                            <div class="placeholder-icon">🔩</div>
-                            <span>Project Image</span>
+                    <div class="project-image" onclick="openModal()">
+                        <div class="slideshow">
+                            <img src="images/images F1/f1.png" alt="F1 Pic 1">
+                            <img src="images/images F1/f1pic2.png" alt="F1 Pic 2">
+                            <img src="images/images F1/f1pic3.png" alt="F1 Pic 3">
+                            <img src="images/images F1/f1pic4.png" alt="F1 Pic 4">
+                            <img src="images/images F1/f1pic5.png" alt="F1 Pic 5">
+                            <img src="images/images F1/f1pic6.png" alt="F1 Pic 6">
+                            <img src="images/images F1/f1pic7.png" alt="F1 Pic 7">
                         </div>
                         <div class="project-overlay"></div>
                     </div>
                     <div class="project-content">
-                        <h3 class="project-title">Project Title 1</h3>
+                        <h3 class="project-title">F1 Car Build on Solidworks</h3>
                         <p class="project-description">
-                            Add a description of your project here. Include details about the problem you solved, 
-                            the engineering principles applied, and the results achieved.
+                            This project features a full 3D model of an F1 pic and other images showcasing the design and analysis work.
                         </p>
                         <div class="project-tags">
                             <span class="tag">CAD</span>
                             <span class="tag">Design</span>
                         </div>
+                        <a href="https://www.youtube.com/watch?v=z9zwbr5eAjo" target="_blank" rel="noopener noreferrer" class="project-link">
+                            <span>View Video</span>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
                         <a href="#" class="project-link">
                             <span>View Details</span>
                             <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
@@ -152,7 +162,7 @@
                 </div>
 
                 <!-- Project Placeholder 2 -->
-                <div class="project-card">
+                <div class="project-card" style="display: none;">
                     <div class="project-number">02</div>
                     <div class="project-image">
                         <div class="project-placeholder">
@@ -181,7 +191,7 @@
                 </div>
 
                 <!-- Project Placeholder 3 -->
-                <div class="project-card">
+                <div class="project-card" style="display: none;">
                     <div class="project-number">03</div>
                     <div class="project-image">
                         <div class="project-placeholder">
@@ -212,6 +222,16 @@
         </div>
     </section>
 
+    <!-- Image Gallery Modal -->
+    <div id="imageModal" class="modal">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <div class="modal-content">
+            <img id="modalImage" src="" alt="Gallery Image">
+            <button class="nav-btn prev" onclick="changeImage(-1)">&#10094;</button>
+            <button class="nav-btn next" onclick="changeImage(1)">&#10095;</button>
+        </div>
+    </div>
+
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="section-divider"></div>
@@ -238,7 +258,7 @@
                     <div class="contact-card glass-card">
                         <div class="contact-icon">📍</div>
                         <strong>Location</strong>
-                        <span>Southern California</span>
+                        <span>California</span>
                     </div>
                 </div>
             </div>
